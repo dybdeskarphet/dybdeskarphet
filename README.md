@@ -8,14 +8,14 @@ Most of my projects fall into two camps: things that make my daily dev life or s
 
 Since I joined GitHub **8** years ago, I’ve pushed **3811** commits, opened **31** issues, sent **44** pull requests, earned **370** stars across **30** projects, contributed to **5** repos.
 
-![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=TypeScript&labelColor=151311&color=%233178c6&message=34.9%25)
-![Python](https://img.shields.io/static/v1?style=flat-square&label=Python&labelColor=151311&color=%233572A5&message=15.9%25)
+![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=TypeScript&labelColor=151311&color=%233178c6&message=34.8%25)
+![Python](https://img.shields.io/static/v1?style=flat-square&label=Python&labelColor=151311&color=%233572A5&message=15.8%25)
 ![HTML](https://img.shields.io/static/v1?style=flat-square&label=HTML&labelColor=151311&color=%23e34c26&message=13.8%25)
 ![Nix](https://img.shields.io/static/v1?style=flat-square&label=Nix&labelColor=151311&color=%237e7eff&message=10%25)
 ![Lua](https://img.shields.io/static/v1?style=flat-square&label=Lua&labelColor=151311&color=%23000080&message=7.6%25)
-![Shell](https://img.shields.io/static/v1?style=flat-square&label=Shell&labelColor=151311&color=%2389e051&message=4.6%25)
+![Shell](https://img.shields.io/static/v1?style=flat-square&label=Shell&labelColor=151311&color=%2389e051&message=4.8%25)
 ![CSS](https://img.shields.io/static/v1?style=flat-square&label=CSS&labelColor=151311&color=%23663399&message=3.8%25)
-![Other](https://img.shields.io/static/v1?style=flat-square&label=Other&labelColor=151311&color=%23ededed&message=9%25)
+![Other](https://img.shields.io/static/v1?style=flat-square&label=Other&labelColor=151311&color=%23ededed&message=8.9%25)
 
 ### My Recent Activity
 
