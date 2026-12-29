@@ -6,7 +6,7 @@ I'm **Arda**. I like working with backend systems, writing pretty much anything 
 
 Most of my projects fall into two camps: things that make my daily dev life or system smoother, and things that just sound cool (or end up a little overengineered). Since I’m still a uni student, all of this happens in my free time - which probably explains the chaos :)
 
-Since I joined GitHub **8** years ago, I’ve pushed **4029** commits, opened **40** issues, sent **44** pull requests, earned **373** stars across **32** projects, contributed to **4** repos.
+Since I joined GitHub **8** years ago, I’ve pushed **4029** commits, opened **41** issues, sent **44** pull requests, earned **373** stars across **32** projects, contributed to **4** repos.
 
 ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=TypeScript&labelColor=151311&color=%233178c6&message=25.8%25)
 ![Vala](https://img.shields.io/static/v1?style=flat-square&label=Vala&labelColor=151311&color=%23a56de2&message=19.9%25)
